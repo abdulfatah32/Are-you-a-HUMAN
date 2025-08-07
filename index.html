@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Are You Human?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="quiz">
+        <img src="logo.jpg" alt="Billions Logo" class="logo">
+        <h1>Are You Human?</h1>
+        <form id="questionnaire">
+            <div class="question">
+                <p>1. What do you do when Wi-Fi stops working?</p>
+                <label><input type="radio" name="q1"> Reboot the router</label><br>
+                <label><input type="radio" name="q1"> Scream at the sky</label><br>
+                <label><input type="radio" name="q1"> Eat the router</label><br>
+            </div>
+            <div class="question">
+                <p>2. Choose your breakfast:</p>
+                <label><input type="radio" name="q2"> Coffee & Toast</label><br>
+                <label><input type="radio" name="q2"> Battery Juice</label><br>
+                <label><input type="radio" name="q2"> Leftover pizza (again)</label><br>
+            </div>
+            <div class="question">
+                <p>3. How do you react to CAPTCHA tests?</p>
+                <label><input type="radio" name="q3"> I click all the traffic lights</label><br>
+                <label><input type="radio" name="q3"> I click randomly and cry</label><br>
+                <label><input type="radio" name="q3"> I decode it with my quantum brain</label><br>
+            </div>
+            <button type="button" onclick="showResult()">Submit</button>
+        </form>
+    </div>
+
+    <div class="container hidden" id="result">
+        <h1>🎉 Congratulations!</h1>
+        <p>You are human! (Probably 😅)</p>
+        <p>We made this for fun... but what about <strong>Billions Network</strong>?</p>
+        <a href="https://billions.network" target="_blank">Explore Billions Network</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0D0D0D;
+    color: #F0F0F0;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background: #1A1A1A;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+h1 {
+    color: #00AEEF;
+}
+
+.logo {
+    width: 100px;
+    border-radius: 50%;
+}
+
+.question {
+    margin: 20px 0;
+    text-align: left;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00AEEF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #008FCC;
+}
+
+.hidden {
+    display: none;
+}
